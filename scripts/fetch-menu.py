@@ -29,7 +29,7 @@ CAMPUS_FILE_PREFIX = {
     "Fazenda": ("fazenda",),
 }
 
-DATE_RE = re.compile(r"^\d{2}/\d{2}/\d{4}$")
+DATE_RE = re.compile(r"^\(?(\d{2})/(\d{2})/(\d{4})\)?$")
 
 # Rótulos do PDF (maiúsculas) -> rótulos usados pelo app
 LABELS = {
@@ -67,6 +67,13 @@ def normalize(value):
     return re.sub(r"\s+", " ", str(value)).strip()
 
 
+def _date_value(value):
+    match = DATE_RE.match(normalize(value))
+    if not match:
+        return None
+    return f"{match.group(1)}/{match.group(2)}/{match.group(3)}"
+
+
 def normalize_label(value):
     raw = normalize(value).upper()
     if raw in LABELS:
@@ -93,7 +100,7 @@ def parse_meal_page(page):
     date_row_idx = None
     date_cols = []
     for ri, row in enumerate(table):
-        cols = [ci for ci, c in enumerate(row) if normalize(c) and DATE_RE.match(normalize(c))]
+        cols = [ci for ci, c in enumerate(row) if _date_value(c)]
         if len(cols) >= 3:
             date_row_idx = ri
             date_cols = cols
@@ -102,7 +109,7 @@ def parse_meal_page(page):
     if date_row_idx is None:
         return {}, []
 
-    dates = [normalize(table[date_row_idx][ci]) for ci in date_cols]
+    dates = [_date_value(table[date_row_idx][ci]) for ci in date_cols]
     label_col = date_cols[0] - 1
 
     result = {d: {} for d in dates}
