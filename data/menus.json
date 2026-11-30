@@ -84,7 +84,7 @@
         "Opção extra": "",
         "Gordura": "",
         "Complemento padrão": "Ovos mexidos",
-        "Complemento ovolacto vegetariano": "Pasta de ricota",
+        "Complemento ovolacto vegetariano": "Bebida láctea",
         "Complemento vegetariano estrito": "Caponata de berinjela",
         "Fruta": "Melão"
       },
@@ -198,7 +198,7 @@
         "Opção extra": "",
         "Gordura": "",
         "Complemento padrão": "Queijo muçarela",
-        "Complemento ovolacto vegetariano": "Bebida láctea",
+        "Complemento ovolacto vegetariano": "Pasta de ricota",
         "Complemento vegetariano estrito": "Pasta de batata doce com amendoim",
         "Fruta": "Salada de frutas"
       },
@@ -269,411 +269,411 @@
   ],
   "Ceilândia": [
     {
-      "date": "2026-11-30",
+      "date": "2026-11-23",
       "desjejum": {
-        "Bebidas": "Leite integral ou Bebida de soja / Café OU Chá",
+        "Bebidas": "Leite integral ou Bebida de soja / Café ou chá",
         "Panificação": "Pão francês ou Pão careca ou Pão integral",
         "Opção extra": "",
         "Gordura": "Manteiga ou creme vegetal",
-        "Complemento padrão": "Carne desfiada",
-        "Complemento ovolacto vegetariano": "Queijo muçarela",
-        "Complemento vegetariano estrito": "Homus de grão de bico",
-        "Fruta": "Abacaxi"
-      },
-      "almoco": {
-        "Salada 1": "Alface lisa com agrião",
-        "Salada 2": "Picles de cebola",
-        "Molho para salada": "Ácido",
-        "Prato principal padrão": "Frango assado com manjericão",
-        "Prato principal ovolacto vegetariano": "Quiche de legumes e lentilha gratinada",
-        "Prato principal vegetariano estrito": "Refogado de lentilha, couve-flor e brócolis",
-        "Guarnição": "Jardineira verde (chuchu e abobrinha)",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Mix de doces OPÇÃO: Fruta",
-        "Bebida (refresco de)": "Morango"
-      },
-      "jantar": {
-        "Salada 1": "Mix de folhas",
-        "Salada 2": "Beterraba ralada",
-        "Molho para salada": "Hortelã",
-        "Prato principal padrão": "Lagarto ao molho escuro",
-        "Prato principal ovolacto vegetariano": "Baião de dois com queijo coalho",
-        "Prato principal vegetariano estrito": "Tomate recheado com soja",
-        "Sopa": "Creme de abóbora",
-        "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Laranja",
-        "Bebida (refresco de)": "Morango"
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "desjejum": {
-        "Bebidas": "",
-        "Panificação": "Pão francês ou Pão careca",
-        "Opção extra": "Pão de queijo",
-        "Gordura": "",
-        "Complemento padrão": "Frango desfiado",
-        "Complemento ovolacto vegetariano": "Queijo minas",
-        "Complemento vegetariano estrito": "Pasta de amendoim",
-        "Fruta": "Melancia"
-      },
-      "almoco": {
-        "Salada 1": "Alface com chicória",
-        "Salada 2": "Abobrinha cozida com orégano",
-        "Molho para salada": "Chipotle / Limão",
-        "Prato principal padrão": "Suíno ao molho de bacon",
-        "Prato principal ovolacto vegetariano": "Ovos assados ao sugo",
-        "Prato principal vegetariano estrito": "Berinjela recheada com homus de grão de bico",
-        "Guarnição": "Cenoura refogada com salsinha",
-        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Maçã",
-        "Bebida (refresco de)": "Acerola"
-      },
-      "jantar": {
-        "Salada 1": "Acelga",
-        "Salada 2": "Salada de macarrão",
-        "Molho para salada": "Manjericão",
-        "Prato principal padrão": "Frango assado ao molho mostarda e mel",
-        "Prato principal ovolacto vegetariano": "Escondidinho de ervilha gratinado",
-        "Prato principal vegetariano estrito": "Bolinho de ervilha",
-        "Sopa": "Sopa de fubá",
-        "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Banana",
-        "Bebida (refresco de)": "Acerola"
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "desjejum": {
-        "Bebidas": "",
-        "Panificação": "Pão francês ou Pão careca ou Pão integral",
-        "Opção extra": "",
-        "Gordura": "",
-        "Complemento padrão": "Ovos mexidos",
-        "Complemento ovolacto vegetariano": "Pasta de ricota",
-        "Complemento vegetariano estrito": "Caponata de berinjela",
-        "Fruta": "Melão"
-      },
-      "almoco": {
-        "Salada 1": "Mix de folhas",
-        "Salada 2": "Abóbora ralada",
-        "Molho para salada": "Salsa",
-        "Prato principal padrão": "Strogonoff de frango",
-        "Prato principal ovolacto vegetariano": "Iscas de soja ao sugo gratinadas",
-        "Prato principal vegetariano estrito": "Polpetone de quinoa",
-        "Guarnição": "Batata sauté",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Mexerica",
-        "Bebida (refresco de)": "Manga"
-      },
-      "jantar": {
-        "Salada 1": "Repolho roxo",
-        "Salada 2": "Tomate",
-        "Molho para salada": "Iogurte / Limão",
-        "Prato principal padrão": "Filé de peixe ao molho de ervas",
-        "Prato principal ovolacto vegetariano": "Omelete caprese gratinada",
-        "Prato principal vegetariano estrito": "Bobó de legumes com soja",
-        "Sopa": "Creme de legumes",
-        "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Doce de banana OPÇÃO: Fruta",
-        "Bebida (refresco de)": "Manga"
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "desjejum": {
-        "Bebidas": "",
-        "Panificação": "Pão francês ou Pão careca ou Pão integral",
-        "Opção extra": "",
-        "Gordura": "",
-        "Complemento padrão": "Patê de frango",
-        "Complemento ovolacto vegetariano": "Ovos mexidos",
-        "Complemento vegetariano estrito": "Homus de abóbora",
-        "Fruta": "Maçã"
-      },
-      "almoco": {
-        "Salada 1": "Acelga temperada",
-        "Salada 2": "Sunomono de rabanete",
-        "Molho para salada": "Ácido",
-        "Prato principal padrão": "Carne de sol",
-        "Prato principal ovolacto vegetariano": "Risoto de brócolis com couve e queijo",
-        "Prato principal vegetariano estrito": "Almôndega de soja ao sugo",
-        "Guarnição": "Mandioca cozida",
-        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Banana",
-        "Bebida (refresco de)": "Limão"
-      },
-      "jantar": {
-        "Salada 1": "Alface crespa",
-        "Salada 2": "Cenoura ralada",
-        "Molho para salada": "Chimichurri / Limão",
-        "Prato principal padrão": "Isca de frango ao molho branco",
-        "Prato principal ovolacto vegetariano": "Quibe de legumes com quinoa gratinado",
-        "Prato principal vegetariano estrito": "Refogado de grão de bico",
-        "Sopa": "Sopa de macarrão com legumes",
-        "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Melancia",
-        "Bebida (refresco de)": "Limão"
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "desjejum": {
-        "Bebidas": "",
-        "Panificação": "Pão francês ou Pão careca",
-        "Opção extra": "Bolo",
-        "Gordura": "",
-        "Complemento padrão": "Iogurte natural",
-        "Complemento ovolacto vegetariano": "Queijo minas",
-        "Complemento vegetariano estrito": "Geleia rústica de abacaxi e chia",
+        "Complemento padrão": "Salsicha ao molho",
+        "Complemento ovolactovegetariano": "Queijo muçarela",
+        "Complemento vegetariano estrito": "Pasta de ervilha com hortelã",
         "Fruta": "Banana"
       },
       "almoco": {
-        "Salada 1": "Couve-manteiga",
-        "Salada 2": "Beterraba ralada",
-        "Molho para salada": "Vinagrete",
-        "Prato principal padrão": "Feijoada",
-        "Prato principal ovolacto vegetariano": "Omelete de cebola ao forno com queijo gratinada",
-        "Prato principal vegetariano estrito": "Feijoada vegetariana",
-        "Guarnição": "Farofa crocante",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Laranja",
-        "Bebida (refresco de)": "Uva"
+        "Salada 1": "Alface crespa",
+        "Salada 2": "Tomate",
+        "Molho para salada": "Salsa",
+        "Prato principal padrão": "Silveirinha de carne",
+        "Prato principal ovolactovegetariano": "Bolinho de lentilha gratinado",
+        "Prato principal vegetariano estrito": "Silveirinha de soja",
+        "Guarnição": "Macarrão temperado",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Maçã",
+        "Bebida (refresco de)": "Guaraná"
       },
       "jantar": {
-        "Salada 1": "Alface roxa",
-        "Salada 2": "Berinjela com azeitonas",
-        "Molho para salada": "Chipotle",
-        "Prato principal padrão": "Hambúrguer gratinado",
-        "Prato principal ovolacto vegetariano": "Nhoque ao molho branco com soja e queijo",
-        "Prato principal vegetariano estrito": "Moqueca de banana da terra com proteína de soja",
-        "Sopa": "Creme de cebola e alho poró",
+        "Salada 1": "Acelga com alface roxa",
+        "Salada 2": "Chuchu cozido com pimentões coloridos",
+        "Molho para salada": "Mostarda e mel /Limão",
+        "Prato principal padrão": "Frango a pizzaiolo",
+        "Prato principal ovolactovegetariano": "Fricassê de palmito com legumes",
+        "Prato principal vegetariano estrito": "Berinjela recheada com homus de grão de bico",
+        "Sopa": "Caldo verde",
         "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Abacaxi",
-        "Bebida (refresco de)": "Uva"
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Laranja",
+        "Bebida (refresco de)": "Guaraná"
       }
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-11-24",
+      "desjejum": {
+        "Bebidas": "",
+        "Panificação": "Pão francês ou Pão careca ou",
+        "Opção extra": "Canjica",
+        "Gordura": "",
+        "Complemento padrão": "Ovos mexidos",
+        "Complemento ovolactovegetariano": "Queijo minas",
+        "Complemento vegetariano estrito": "Bolonhesa de soja",
+        "Fruta": "Melancia"
+      },
+      "almoco": {
+        "Salada 1": "Mix de folhas",
+        "Salada 2": "Picles de beterraba",
+        "Molho para salada": "Manjericão",
+        "Prato principal padrão": "Frango assado",
+        "Prato principal ovolactovegetariano": "Croquete de soja com queijo",
+        "Prato principal vegetariano estrito": "Grão de bico à indiana",
+        "Guarnição": "Cenoura cozida com salsinha",
+        "Acompanhamentos": "Arroz branco e integral Feijão preto",
+        "Sobremesa": "Mix de doces OPÇÃO: Fruta",
+        "Bebida (refresco de)": "Laranja"
+      },
+      "jantar": {
+        "Salada 1": "Alface com couve",
+        "Salada 2": "Abobrinha com manjericão",
+        "Molho para salada": "Gengibre",
+        "Prato principal padrão": "Carne de sol",
+        "Prato principal ovolactovegetariano": "Bife de soja a pizzaiolo",
+        "Prato principal vegetariano estrito": "Ervilha ao sugo",
+        "Sopa": "Sopa minestrone",
+        "Torrada": "Torrada",
+        "Acompanhamentos": "Arroz branco e integral Feijão preto",
+        "Sobremesa": "Melão",
+        "Bebida (refresco de)": "Laranja"
+      }
+    },
+    {
+      "date": "2026-11-25",
       "desjejum": {
         "Bebidas": "",
         "Panificação": "Pão francês ou Pão careca ou Pão integral",
         "Opção extra": "",
         "Gordura": "",
-        "Complemento padrão": "Queijo muçarela",
-        "Complemento ovolacto vegetariano": "Bebida láctea",
-        "Complemento vegetariano estrito": "Pasta de batata doce com amendoim",
+        "Complemento padrão": "Frango desfiado",
+        "Complemento ovolactovegetariano": "Creme de ricota com azeitonas",
+        "Complemento vegetariano estrito": "Caponata de berinjela",
+        "Fruta": "Maçã"
+      },
+      "almoco": {
+        "Salada 1": "Acelga",
+        "Salada 2": "Rabanete",
+        "Molho para salada": "Chimichurri",
+        "Prato principal padrão": "Lasanha à bolonhesa",
+        "Prato principal ovolactovegetariano": "Isca de soja ao sugo gratinada",
+        "Prato principal vegetariano estrito": "Tomate recheado com homus de ervilha",
+        "Guarnição": "Chuchu com vagem",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Laranja",
+        "Bebida (refresco de)": "Acerola"
+      },
+      "jantar": {
+        "Salada 1": "Alface roxa e rúcula",
+        "Salada 2": "Beterraba ralada",
+        "Molho para salada": "Limão /Hortelã",
+        "Prato principal padrão": "Suíno ao molho de mostarda",
+        "Prato principal ovolactovegetariano": "Ovos mexidos",
+        "Prato principal vegetariano estrito": "Hambúrguer de abóbora com gergelim",
+        "Sopa": "Creme de cebola caramelizada",
+        "Torrada": "Torrada",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Doce de leite OPÇÃO: Fruta",
+        "Bebida (refresco de)": "Acerola"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "desjejum": {
+        "Bebidas": "",
+        "Panificação": "Pão francês ou Pão careca ou Pão integral",
+        "Opção extra": "",
+        "Gordura": "",
+        "Complemento padrão": "Carne bovina moída",
+        "Complemento ovolactovegetariano": "Queijo muçarela",
+        "Complemento vegetariano estrito": "Requeijão de ervas",
+        "Fruta": "Mamão"
+      },
+      "almoco": {
+        "Salada 1": "Repolho roxo",
+        "Salada 2": "Antepasto de abobrinha",
+        "Molho para salada": "Ácido",
+        "Prato principal padrão": "Cubos de frango ao molho sugo",
+        "Prato principal ovolactovegetariano": "Risoto de espinafre",
+        "Prato principal vegetariano estrito": "Charuto de couve com PTS",
+        "Guarnição": "Mix de batatas",
+        "Acompanhamentos": "Arroz branco e integral Feijão preto",
+        "Sobremesa": "Melão",
+        "Bebida (refresco de)": "Manga"
+      },
+      "jantar": {
+        "Salada 1": "Mix de folhas",
+        "Salada 2": "Pepino em cubos com gergelim",
+        "Molho para salada": "Manjericão",
+        "Prato principal padrão": "Strogonoff de carne",
+        "Prato principal ovolactovegetariano": "Macarrão ao molho branco com lentilha",
+        "Prato principal vegetariano estrito": "Moqueca de vegetais com palmito e Castanhas",
+        "Sopa": "Creme de cenoura com gengibre",
+        "Torrada": "Torrada",
+        "Acompanhamentos": "Arroz branco e integral Feijão preto",
+        "Sobremesa": "Maçã",
+        "Bebida (refresco de)": "Manga"
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "desjejum": {
+        "Bebidas": "",
+        "Panificação": "Pão francês ou Pão careca ou",
+        "Opção extra": "Broa de milho",
+        "Gordura": "",
+        "Complemento padrão": "Queijo minas",
+        "Complemento ovolactovegetariano": "Ricota temperada",
+        "Complemento vegetariano estrito": "Amendotela",
         "Fruta": "Salada de frutas"
       },
       "almoco": {
-        "Salada 1": "Mostarda",
-        "Salada 2": "Tomate",
-        "Molho para salada": "Mostarda e mel / Limão",
-        "Prato principal padrão": "Bife de carne bovina ao molho",
-        "Prato principal ovolacto vegetariano": "Hambúrguer de ervilha gratinado",
-        "Prato principal vegetariano estrito": "Ervilha com couve-flor ao curry",
-        "Guarnição": "Milho cozido",
+        "Salada 1": "Alface com agrião",
+        "Salada 2": "Tomate, cebola e pimentão em cubos",
+        "Molho para salada": "Hortelã / Limão",
+        "Prato principal padrão": "Peixe ao molho bechamel gratinado",
+        "Prato principal ovolactovegetariano": "Ovos assados ao sugo",
+        "Prato principal vegetariano estrito": "Guisado de grãos de soja",
+        "Guarnição": "Abóbora assada",
         "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Melão",
-        "Bebida (refresco de)": "Morango"
+        "Sobremesa": "Banana",
+        "Bebida (refresco de)": "Maracujá"
+      },
+      "jantar": {
+        "Salada 1": "Acelga temperada",
+        "Salada 2": "Picles de rabanete",
+        "Molho para salada": "Chipotle",
+        "Prato principal padrão": "Frango assado ao molho barbecue",
+        "Prato principal ovolactovegetariano": "Lasanha de brócolis",
+        "Prato principal vegetariano estrito": "Ervilha refogada com brócolis e couve-flor",
+        "Sopa": "Sopa canjiquinha",
+        "Torrada": "Torrada",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Melancia",
+        "Bebida (refresco de)": "Maracujá"
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "desjejum": {
+        "Bebidas": "",
+        "Panificação": "Pão francês ou Pão careca ou Pão integral",
+        "Opção extra": "",
+        "Gordura": "",
+        "Complemento padrão": "Carne bovina desfiada",
+        "Complemento ovolactovegetariano": "Bebida láctea",
+        "Complemento vegetariano estrito": "Guacamole",
+        "Fruta": "Abacaxi"
+      },
+      "almoco": {
+        "Salada 1": "Chicória",
+        "Salada 2": "Salada mista",
+        "Molho para salada": "Ervas finas",
+        "Prato principal padrão": "Bife bovino ao molho sugo",
+        "Prato principal ovolactovegetariano": "Empadão de legumes com ervilha gratinado",
+        "Prato principal vegetariano estrito": "Escondidinho de legumes com lentilha",
+        "Guarnição": "Berinjela assada com cebola",
+        "Acompanhamentos": "Arroz branco e integral Feijão preto",
+        "Sobremesa": "Mamão",
+        "Bebida (refresco de)": "Uva"
       },
       "jantar": {}
     }
   ],
   "Gama": [
     {
-      "date": "2026-11-30",
+      "date": "2026-11-23",
       "desjejum": {
-        "Bebidas": "Leite integral ou Bebida de soja / Café OU Chá",
+        "Bebidas": "Leite integral ou Bebida de soja / Café ou chá",
         "Panificação": "Pão francês ou Pão careca ou Pão integral",
         "Opção extra": "",
         "Gordura": "Manteiga ou creme vegetal",
-        "Complemento padrão": "Carne desfiada",
-        "Complemento ovolacto vegetariano": "Queijo muçarela",
-        "Complemento vegetariano estrito": "Homus de grão de bico",
-        "Fruta": "Abacaxi"
-      },
-      "almoco": {
-        "Salada 1": "Alface lisa com agrião",
-        "Salada 2": "Picles de cebola",
-        "Molho para salada": "Ácido",
-        "Prato principal padrão": "Frango assado com manjericão",
-        "Prato principal ovolacto vegetariano": "Quiche de legumes e lentilha gratinada",
-        "Prato principal vegetariano estrito": "Refogado de lentilha, couve- flor e brócolis",
-        "Guarnição": "Jardineira verde (chuchu e abobrinha)",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Mix de doces OPÇÃO: Fruta",
-        "Bebida (refresco de)": "Morango"
-      },
-      "jantar": {
-        "Salada 1": "Mix de folhas",
-        "Salada 2": "Beterraba ralada",
-        "Molho para salada": "Hortelã",
-        "Prato principal padrão": "Lagarto ao molho escuro",
-        "Prato principal ovolacto vegetariano": "Baião de dois com queijo coalho",
-        "Prato principal vegetariano estrito": "Tomate recheado com soja",
-        "Sopa": "Creme de abóbora",
-        "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Laranja",
-        "Bebida (refresco de)": "Morango"
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "desjejum": {
-        "Bebidas": "",
-        "Panificação": "Pão francês ou Pão careca",
-        "Opção extra": "Pão de queijo",
-        "Gordura": "",
-        "Complemento padrão": "Frango desfiado",
-        "Complemento ovolacto vegetariano": "Queijo minas",
-        "Complemento vegetariano estrito": "Pasta de amendoim",
-        "Fruta": "Melancia"
-      },
-      "almoco": {
-        "Salada 1": "Alface com chicória",
-        "Salada 2": "Abobrinha cozida com orégano",
-        "Molho para salada": "Chipotle / Limão",
-        "Prato principal padrão": "Suíno ao molho de bacon",
-        "Prato principal ovolacto vegetariano": "Ovos assados ao sugo",
-        "Prato principal vegetariano estrito": "Berinjela recheada com homus de grão de bico",
-        "Guarnição": "Cenoura refogada com salsinha",
-        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Maçã",
-        "Bebida (refresco de)": "Acerola"
-      },
-      "jantar": {
-        "Salada 1": "Acelga",
-        "Salada 2": "Salada de macarrão",
-        "Molho para salada": "Manjericão",
-        "Prato principal padrão": "Frango assado ao molho mostarda e mel",
-        "Prato principal ovolacto vegetariano": "Escondidinho de ervilha gratinado",
-        "Prato principal vegetariano estrito": "Bolinho de ervilha",
-        "Sopa": "Sopa de fubá",
-        "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Banana",
-        "Bebida (refresco de)": "Acerola"
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "desjejum": {
-        "Bebidas": "",
-        "Panificação": "Pão francês ou Pão careca ou Pão integral",
-        "Opção extra": "",
-        "Gordura": "",
-        "Complemento padrão": "Ovos mexidos",
-        "Complemento ovolacto vegetariano": "Pasta de ricota",
-        "Complemento vegetariano estrito": "Caponata de berinjela",
-        "Fruta": "Melão"
-      },
-      "almoco": {
-        "Salada 1": "Mix de folhas",
-        "Salada 2": "Abóbora ralada",
-        "Molho para salada": "Salsa",
-        "Prato principal padrão": "Strogonoff de frango",
-        "Prato principal ovolacto vegetariano": "Iscas de soja ao sugo gratinadas",
-        "Prato principal vegetariano estrito": "Polpetone de quinoa",
-        "Guarnição": "Batata sauté",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Mexerica",
-        "Bebida (refresco de)": "Manga"
-      },
-      "jantar": {
-        "Salada 1": "Repolho roxo",
-        "Salada 2": "Tomate",
-        "Molho para salada": "Iogurte / Limão",
-        "Prato principal padrão": "Filé de peixe ao molho de ervas",
-        "Prato principal ovolacto vegetariano": "Omelete caprese gratinada",
-        "Prato principal vegetariano estrito": "Bobó de legumes com soja",
-        "Sopa": "Creme de legumes",
-        "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Doce de banana OPÇÃO: Fruta",
-        "Bebida (refresco de)": "Manga"
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "desjejum": {
-        "Bebidas": "",
-        "Panificação": "Pão francês ou Pão careca ou Pão integral",
-        "Opção extra": "",
-        "Gordura": "",
-        "Complemento padrão": "Patê de frango",
-        "Complemento ovolacto vegetariano": "Ovos mexidos",
-        "Complemento vegetariano estrito": "Homus de abóbora",
-        "Fruta": "Maçã"
-      },
-      "almoco": {
-        "Salada 1": "Acelga temperada",
-        "Salada 2": "Sunomono de rabanete",
-        "Molho para salada": "Ácido",
-        "Prato principal padrão": "Carne de sol",
-        "Prato principal ovolacto vegetariano": "Risoto de brócolis com couve e queijo",
-        "Prato principal vegetariano estrito": "Almôndega de soja ao sugo",
-        "Guarnição": "Mandioca cozida",
-        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Banana",
-        "Bebida (refresco de)": "Limão"
-      },
-      "jantar": {
-        "Salada 1": "Alface crespa",
-        "Salada 2": "Cenoura ralada",
-        "Molho para salada": "Chimichurri / Limão",
-        "Prato principal padrão": "Isca de frango ao molho branco",
-        "Prato principal ovolacto vegetariano": "Quibe de legumes com quinoa gratinado",
-        "Prato principal vegetariano estrito": "Refogado de grão de bico",
-        "Sopa": "Sopa de macarrão com legumes",
-        "Torrada": "Torrada",
-        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
-        "Sobremesa": "Melancia",
-        "Bebida (refresco de)": "Limão"
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "desjejum": {
-        "Bebidas": "",
-        "Panificação": "Pão francês ou Pão careca",
-        "Opção extra": "Bolo",
-        "Gordura": "",
-        "Complemento padrão": "Iogurte natural",
-        "Complemento ovolacto vegetariano": "Queijo minas",
-        "Complemento vegetariano estrito": "Geleia rústica de abacaxi e chia",
+        "Complemento padrão": "Salsicha ao molho",
+        "Complemento ovolactovegetariano": "Queijo muçarela",
+        "Complemento vegetariano estrito": "Pasta de ervilha com hortelã",
         "Fruta": "Banana"
       },
       "almoco": {
-        "Salada 1": "Couve-manteiga",
-        "Salada 2": "Beterraba ralada",
-        "Molho para salada": "Vinagrete",
-        "Prato principal padrão": "Feijoada",
-        "Prato principal ovolacto vegetariano": "Omelete de cebola ao forno com queijo gratinada",
-        "Prato principal vegetariano estrito": "Feijoada vegetariana",
-        "Guarnição": "Farofa crocante",
-        "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Laranja",
-        "Bebida (refresco de)": "Uva"
+        "Salada 1": "Alface crespa",
+        "Salada 2": "Tomate",
+        "Molho para salada": "Salsa",
+        "Prato principal padrão": "Silveirinha de carne",
+        "Prato principal ovolactovegetariano": "Bolinho de lentilha gratinado",
+        "Prato principal vegetariano estrito": "Silveirinha de soja",
+        "Guarnição": "Macarrão temperado",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Maçã",
+        "Bebida (refresco de)": "Guaraná"
       },
       "jantar": {
-        "Salada 1": "Alface roxa",
-        "Salada 2": "Berinjela com azeitonas",
-        "Molho para salada": "Chipotle",
-        "Prato principal padrão": "Hambúrguer gratinado",
-        "Prato principal ovolacto vegetariano": "Nhoque ao molho branco com soja e queijo",
-        "Prato principal vegetariano estrito": "Moqueca de banana da terra com proteína de soja",
-        "Sopa": "Creme de cebola e alho poró",
+        "Salada 1": "Acelga com alface roxa",
+        "Salada 2": "Chuchu cozido com pimentões coloridos",
+        "Molho para salada": "Mostarda e mel / Limão",
+        "Prato principal padrão": "Frango a pizzaiolo",
+        "Prato principal ovolactovegetariano": "Fricassê de palmito com legumes",
+        "Prato principal vegetariano estrito": "Berinjela recheada com homus de grão de bico",
+        "Sopa": "Caldo verde",
+        "Torrada": "Torrada",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Laranja",
+        "Bebida (refresco de)": "Guaraná"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "desjejum": {
+        "Bebidas": "",
+        "Panificação": "Pão francês ou Pão careca ou",
+        "Opção extra": "Canjica",
+        "Gordura": "",
+        "Complemento padrão": "Ovos mexidos",
+        "Complemento ovolactovegetariano": "Queijo minas",
+        "Complemento vegetariano estrito": "Bolonhesa de soja",
+        "Fruta": "Melancia"
+      },
+      "almoco": {
+        "Salada 1": "Mix de folhas",
+        "Salada 2": "Picles de beterraba",
+        "Molho para salada": "Manjericão",
+        "Prato principal padrão": "Frango assado",
+        "Prato principal ovolactovegetariano": "Croquete de soja com queijo",
+        "Prato principal vegetariano estrito": "Grão de bico à indiana",
+        "Guarnição": "Cenoura cozida com salsinha",
+        "Acompanhamentos": "Arroz branco e integral Feijão preto",
+        "Sobremesa": "Mix de doces OPÇÃO: Fruta",
+        "Bebida (refresco de)": "Laranja"
+      },
+      "jantar": {
+        "Salada 1": "Alface com couve",
+        "Salada 2": "Abobrinha com manjericão",
+        "Molho para salada": "Gengibre",
+        "Prato principal padrão": "Carne de sol",
+        "Prato principal ovolactovegetariano": "Bife de soja a pizzaiolo",
+        "Prato principal vegetariano estrito": "Ervilha ao sugo",
+        "Sopa": "Sopa minestrone",
         "Torrada": "Torrada",
         "Acompanhamentos": "Arroz branco e integral Feijão preto",
-        "Sobremesa": "Abacaxi",
-        "Bebida (refresco de)": "Uva"
+        "Sobremesa": "Melão",
+        "Bebida (refresco de)": "Laranja"
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "desjejum": {
+        "Bebidas": "",
+        "Panificação": "Pão francês ou Pão careca ou Pão integral",
+        "Opção extra": "",
+        "Gordura": "",
+        "Complemento padrão": "Frango desfiado",
+        "Complemento ovolactovegetariano": "Creme de ricota com azeitonas",
+        "Complemento vegetariano estrito": "Caponata de berinjela",
+        "Fruta": "Maçã"
+      },
+      "almoco": {
+        "Salada 1": "Acelga",
+        "Salada 2": "Rabanete",
+        "Molho para salada": "Chimichurri",
+        "Prato principal padrão": "Lasanha à bolonhesa",
+        "Prato principal ovolactovegetariano": "Isca de soja ao sugo gratinada",
+        "Prato principal vegetariano estrito": "Tomate recheado com homus de ervilha",
+        "Guarnição": "Chuchu com vagem",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Laranja",
+        "Bebida (refresco de)": "Acerola"
+      },
+      "jantar": {
+        "Salada 1": "Alface roxa e rúcula",
+        "Salada 2": "Beterraba ralada",
+        "Molho para salada": "Limão /Hortelã",
+        "Prato principal padrão": "Suíno ao molho de mostarda",
+        "Prato principal ovolactovegetariano": "Ovos mexidos",
+        "Prato principal vegetariano estrito": "Hambúrguer de abóbora com gergelim",
+        "Sopa": "Creme de cebola caramelizada",
+        "Torrada": "Torrada",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Doce de leite OPÇÃO: Fruta",
+        "Bebida (refresco de)": "Acerola"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "desjejum": {
+        "Bebidas": "",
+        "Panificação": "Pão francês ou Pão careca ou Pão integral",
+        "Opção extra": "",
+        "Gordura": "",
+        "Complemento padrão": "Carne bovina moída",
+        "Complemento ovolactovegetariano": "Queijo muçarela",
+        "Complemento vegetariano estrito": "Requeijão de ervas",
+        "Fruta": "Mamão"
+      },
+      "almoco": {
+        "Salada 1": "Repolho roxo",
+        "Salada 2": "Antepasto de abobrinha",
+        "Molho para salada": "Ácido",
+        "Prato principal padrão": "Cubos de frango ao molho sugo",
+        "Prato principal ovolactovegetariano": "Risoto de espinafre",
+        "Prato principal vegetariano estrito": "Charuto de couve com PTS",
+        "Guarnição": "Mix de batatas",
+        "Acompanhamentos": "Arroz branco e integral Feijão preto",
+        "Sobremesa": "Melão",
+        "Bebida (refresco de)": "Manga"
+      },
+      "jantar": {
+        "Salada 1": "Mix de folhas",
+        "Salada 2": "Pepino em cubos com gergelim",
+        "Molho para salada": "Manjericão",
+        "Prato principal padrão": "Strogonoff de carne",
+        "Prato principal ovolactovegetariano": "Macarrão ao molho branco com lentilha",
+        "Prato principal vegetariano estrito": "Moqueca de vegetais com palmito e Castanhas",
+        "Sopa": "Creme de cenoura com gengibre",
+        "Torrada": "Torrada",
+        "Acompanhamentos": "Arroz branco e integral Feijão preto",
+        "Sobremesa": "Maçã",
+        "Bebida (refresco de)": "Manga"
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "desjejum": {
+        "Bebidas": "",
+        "Panificação": "Pão francês ou Pão careca ou",
+        "Opção extra": "Broa de milho",
+        "Gordura": "",
+        "Complemento padrão": "Queijo minas",
+        "Complemento ovolactovegetariano": "Ricota temperada",
+        "Complemento vegetariano estrito": "Amendotela",
+        "Fruta": "Salada de frutas"
+      },
+      "almoco": {
+        "Salada 1": "Alface com agrião",
+        "Salada 2": "Tomate, cebola e pimentão em cubos",
+        "Molho para salada": "Hortelã / Limão",
+        "Prato principal padrão": "Peixe ao molho bechamel gratinado",
+        "Prato principal ovolactovegetariano": "Ovos assados ao sugo",
+        "Prato principal vegetariano estrito": "Guisado de grãos de soja",
+        "Guarnição": "Abóbora assada",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Banana",
+        "Bebida (refresco de)": "Maracujá"
+      },
+      "jantar": {
+        "Salada 1": "Acelga temperada",
+        "Salada 2": "Picles de rabanete",
+        "Molho para salada": "Chipotle",
+        "Prato principal padrão": "Frango assado ao molho barbecue",
+        "Prato principal ovolactovegetariano": "Lasanha de brócolis",
+        "Prato principal vegetariano estrito": "Ervilha refogada com brócolis e couve-flor",
+        "Sopa": "Sopa canjiquinha",
+        "Torrada": "Torrada",
+        "Acompanhamentos": "Arroz branco e integral Feijão carioca",
+        "Sobremesa": "Melancia",
+        "Bebida (refresco de)": "Maracujá"
       }
     }
   ],
